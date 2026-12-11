@@ -566,3 +566,13 @@ adopters:
     country:
       - TR
     description: "Multiple jobs, one system. Different robots, each built for its own kind of work, working in harmony on one platform. All sharing the same base software stack and hardware components."
+
+  - organization: "Retrams AS"
+    organization_url: "https://www.retrams.no/"
+    project: "RMRS"
+    domain:
+      - Healthcare/Medical
+    date_added: "2026-12-11"
+    country:
+      - NO
+    description: "Handling of reusable surgical equipment using ROS2."
